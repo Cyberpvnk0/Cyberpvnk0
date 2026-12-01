@@ -1,51 +1,42 @@
 # Alec Minello
 
-**AI Solutions Engineer | AI Implementation & Intelligent Automation**
+**Quality assurance and full-stack engineering**
 
-I bring eight years of sales experience to software delivery. I work with customers to understand the decision they need to make, where their information lives, and what slows them down. Then I build a workflow they can try, explain the tradeoffs, and use their feedback to refine it. I also lead a freelance development team and work directly with clients on requirements and delivery.
+I build and test software that people use to make decisions. On AirCore, that meant checking whether a student could use a property's projected income and expenses to decide whether a lease made sense. In manual QA, it means giving a developer a repeatable way to see what went wrong and checking the same workflow after a fix.
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/alecminello/)
+[LinkedIn](https://www.linkedin.com/in/alecminello/)
 
-## AirCore at CF Capital Partners
+## Professional work
 
-Before committing to a lease, a rental-arbitrage operator needs to know how much occupancy will cover costs and how long it will take to recover the setup expense. As a **Sales Team Lead at CF Capital Partners**, I saw an opportunity to put those decisions and the next landlord conversation in one place. I proposed the solution and independently designed and built AirCore.
+### CF Capital Partners — QA & Full-Stack Engineer
 
-I built the workflow around three decisions. Compare income and operating costs. Inspect cash flow, break-even occupancy and payback. Then save the opportunity, record the landlord contact and keep track of the next follow-up. The public page walks through an example. The deal workspace requires sign-in.
+February 2023 – January 2025
 
-[![AirCore underwriting example on the public product page](screenshots/aircore.png)](https://360-bnb-solutions-webapp.vercel.app)
+I proposed, designed, and built AirCore, a private deal workspace for students in CF Capital Partners’ Airbnb rental-arbitrage coaching program. Students can estimate cash flow, break-even occupancy, and the time it would take to recover setup costs. They can also save an opportunity and track their next landlord follow-up. I handled QA from requirements review through release, checking the underwriting calculations and testing the workflow from the first input through a saved deal.
 
-**Implementation** · Next.js, React, TypeScript and Supabase. I built the underwriting calculations and connected the research workflow to server-side adapters for AirROI and RentCast. The code also includes an Anthropic-powered research assistant for accounts with access. Visitors can inspect the underwriting example on the public page. [View AirCore](https://360-bnb-solutions-webapp.vercel.app)
+Built with Next.js, React, TypeScript, and Supabase. [View the public underwriting example](https://360-bnb-solutions-webapp.vercel.app)
 
-## Selected solutions
+### TurboDebt — Associate QA Engineer
 
-| Project | What I built | Where to start |
-| --- | --- | --- |
-| **REI Workspace** | A workspace for investment deals. I connected property discovery and deal analysis with offers, counteroffers, messages and document signing so that users can follow one deal through several decisions. | [Browse the public marketplace](https://reiworkspace.com/marketplace) |
-| **Cineasta** | A filmmaking prototype for briefs, references, storyboards and shot planning. The backend includes Supabase authentication, Anthropic planning routes and Stripe checkout and webhook handlers. Guests can try the creative controls with simulated rendering and checkout. | [Enter the guest workspace](https://cineasta.ai/demo) |
-| **Sampla** | A music discovery prototype for producers. I built filters for tempo, key, genre and duration around a playable library with saved favorites. The generation interface illustrates a planned capability. | [Explore the sample library](https://sampla.vercel.app/explore) |
+February 2020 – January 2023
 
-## How I deliver
+I handled day-to-day manual QA in the IT department. I tested client-management workflows, documented defects in tickets, and retested fixes against the steps that originally exposed each issue.
 
-**Discovery and solution design.** I use the same questions in discovery calls and product planning. Who does the work today? What information do they need? What would let the customer tell that the solution worked? At CF Capital Partners, those questions connected a sales team's operational problem to a concrete underwriting workflow.
+## Selected personal projects
 
-**AI-assisted implementation.** I use OpenAI Codex and Claude Code to accelerate development. I own the requirements, product decisions, interface design, implementation choices, testing and deployment. When a feature depends on an external service, I distinguish the configured integration from what a visitor can exercise in the demo.
-
-**Validation and handoff.** I work through the customer's task end to end, from the first input to the saved result. I check calculations, state changes and failure paths, then use a working demo to discuss gaps and next steps with stakeholders.
-
-| Area | Technologies and methods |
+| Project | What you can try |
 | --- | --- |
-| Application delivery | TypeScript, JavaScript, React, Next.js, Node.js, PostgreSQL, Supabase and Vercel |
-| Product and integration design | API integrations, data modeling, interactive prototypes, requirements analysis and workflow automation |
-| AI development | Codex and Claude Code for implementation. My areas of study include tool calling, retrieval-augmented generation, LangChain and LangGraph. |
-| Customer work | Consultative selling, discovery, technical demonstrations, stakeholder communication, troubleshooting and team leadership |
+| [REI Workspace](https://reiworkspace.com/marketplace) | Browse wholesale real estate deals. The workspace connects deal analysis with offers, counteroffers, messaging, and document signing. |
+| [Faultline](https://bug-triage-workspace.vercel.app) | Compare reproduction evidence on bug reports, review possible duplicates, and track fixes through verification. |
+| [Relay Practice](https://relay-support-practice.vercel.app) | Work through a customer-support scenario and review the conversation from a coach’s perspective. |
+| [Daymark](https://employee-onboarding-desk.vercel.app) | Transfer a contractor to another team in the onboarding demo and inspect the effect on tasks and access requirements. |
+| [Cineasta](https://cineasta.ai/demo) | Turn a film brief and visual references into a storyboard and shot plan. The guest prototype simulates rendering and checkout. |
+| [Sampla](https://sampla.vercel.app/explore) | Explore a playable sample-library prototype with tempo, key, genre, and duration filters and saved favorites. |
+| [Tenderline](https://industry-application-studio.vercel.app/bidroom/) | Compare subcontractor bids against a common construction scope and record the award decision. |
+| [Clearbook](https://industry-application-studio.vercel.app/clearing/) | Match invoice lines to orders and receipts, approve amounts, and resolve discrepancies. |
+| [Motorhouse](https://industry-application-studio.vercel.app/motorhouse/) | Compare vehicles, submit a trade appraisal, and track a service estimate through the workshop. |
+| [Stillwell](https://industry-application-studio.vercel.app/stillwell/) | Compare architectural properties, reserve an open-house visit, or work through a buyer consultation. |
 
-## More workflows to try
+## Training
 
-| Demo | A task to try |
-| --- | --- |
-| [Relay Practice](https://relay-support-practice.vercel.app) | Work through a support scenario, then review the evidence and decisions as a coach. |
-| [Daymark](https://employee-onboarding-desk.vercel.app) | Move a contractor to a new team and inspect what happens to completed tasks and access requirements. |
-| [Faultline](https://bug-triage-workspace.vercel.app) | Compare two bug reports, inspect the proposed match and follow a fix through verification. |
-| [Industry Studio](https://industry-application-studio.vercel.app/) | Explore 13 industry demos, including [bid comparison](https://industry-application-studio.vercel.app/bidroom/), [invoice reconciliation](https://industry-application-studio.vercel.app/clearing/), [dealership operations](https://industry-application-studio.vercel.app/motorhouse/) and [real estate listings](https://industry-application-studio.vercel.app/stillwell/). |
-
-I'm pursuing customer-facing AI solutions engineering and implementation roles where I can own discovery, build integrations and automation, and help customers adopt what we deliver. [Get in touch on LinkedIn](https://www.linkedin.com/in/alecminello/)
+[Software Testing Fundamentals and Methodologies](https://coursera.org/verify/D8T3BP8BPSIA) · Microsoft via Coursera, December 2026. In the MindBridge lab, I wrote acceptance criteria, tested desktop and mobile sharing, and documented an HTTP 500 response with steps to reproduce it.
