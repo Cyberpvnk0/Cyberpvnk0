@@ -16,7 +16,7 @@ February 2023 – January 2025
 
 I proposed, designed, and built AirCore, a private deal workspace for students in CF Capital Partners’ Airbnb rental-arbitrage coaching program. Students can estimate cash flow, break-even occupancy, and the time it would take to recover setup costs. They can also save an opportunity and track their next landlord follow-up. I handled QA from requirements review through release, checking the underwriting calculations and testing the workflow from the first input through a saved deal.
 
-Built with Next.js, React, TypeScript, and Supabase. [View the public underwriting example](https://360-bnb-solutions-webapp.vercel.app)
+I built AirCore with Next.js, React, TypeScript, and Supabase. Only students enrolled in the coaching program can access the live workspace. [View the public AirCore demo](https://360-bnb-solutions-webapp.vercel.app)
 
 ### TurboDebt — Associate QA Engineer
 
