@@ -2,7 +2,9 @@
 
 **Quality assurance and full-stack engineering**
 
-I build and test software that people use to make decisions. On AirCore, that meant checking whether a student could use a property's projected income and expenses to decide whether a lease made sense. In manual QA, it means giving a developer a repeatable way to see what went wrong and checking the same workflow after a fix.
+I started working on software in 2017, first in QA and then in UI/UX design. I later began using Cursor and Codex in my development workflow.
+
+On AirCore, I built and tested the tools students use to decide whether a property's projected income justifies signing a lease. Testing that decision meant checking the calculations as well as what students saw on screen.
 
 [LinkedIn](https://www.linkedin.com/in/alecminello/)
 
