@@ -14,7 +14,7 @@ My testing toolkit includes Playwright and TypeScript for end-to-end browser tes
 
 ### CF Capital Partners — QA & Full-Stack Engineer
 
-2023–2025
+2023–2026
 
 I proposed, designed, and built AirCore, a private deal workspace for students in CF Capital Partners’ Airbnb rental-arbitrage coaching program. Students can estimate cash flow, break-even occupancy, and the time it would take to recover setup costs. They can also save an opportunity and track their next landlord follow-up. I handled QA from requirements review through release, checking the underwriting calculations and testing the workflow from the first input through a saved deal.
 
