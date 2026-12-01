@@ -6,13 +6,15 @@ I started working on software in 2017, first in QA and then in UI/UX design. I l
 
 On AirCore, I built and tested the tools students use to decide whether a property's projected income justifies signing a lease. Testing that decision meant checking the calculations as well as what students saw on screen.
 
+My testing toolkit includes Playwright and TypeScript for end-to-end browser tests, Postman for REST APIs, and Appium for mobile automation. I use Xcode for iOS testing and Android Studio for Android testing, alongside mobile web and responsive layout checks.
+
 [LinkedIn](https://www.linkedin.com/in/alecminello/)
 
 ## Professional work
 
 ### CF Capital Partners — QA & Full-Stack Engineer
 
-February 2023 – January 2025
+2023–2025
 
 I proposed, designed, and built AirCore, a private deal workspace for students in CF Capital Partners’ Airbnb rental-arbitrage coaching program. Students can estimate cash flow, break-even occupancy, and the time it would take to recover setup costs. They can also save an opportunity and track their next landlord follow-up. I handled QA from requirements review through release, checking the underwriting calculations and testing the workflow from the first input through a saved deal.
 
@@ -20,7 +22,7 @@ I built AirCore with Next.js, React, TypeScript, and Supabase. Only students enr
 
 ### TurboDebt — Associate QA Engineer
 
-February 2020 – January 2023
+2020–2023
 
 I handled day-to-day manual QA in the IT department. I tested client-management workflows, documented defects in tickets, and retested fixes against the steps that originally exposed each issue.
 
