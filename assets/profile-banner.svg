@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+<title id="title">Alec Minello — Software and Games</title><desc id="desc">Full-stack and game development, software QA and game QA.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101c33"/><stop offset="1" stop-color="#203c5c"/></linearGradient></defs>
+<rect width="1280" height="320" rx="18" fill="url(#bg)"/>
+<path d="M0 316H1280" stroke="#66d8d1" stroke-width="8"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="58" y="88" fill="#8ce6df" font-size="14" letter-spacing="3">BUILD THE EXPERIENCE. VERIFY THE DETAILS.</text>
+<text x="56" y="158" fill="#f7faff" font-size="58" font-weight="700">Alec Minello</text>
+<text x="58" y="207" fill="#d6e0f3" font-size="27">Full-Stack &amp; Game Development</text>
+<text x="58" y="250" fill="#8ce6df" font-size="27">Software QA &amp; Game QA</text></g><g transform="translate(1015 64)" fill="none" stroke="#76d9d4" stroke-width="2" opacity=".8"><path d="M0 0h190v190H0z"/><path d="M28 28h134v134H28z"/><path d="M60 60h70v70H60z"/><path d="M95 -24v72M95 142v72M-24 95h72M142 95h72"/><circle cx="95" cy="95" r="12"/></g>
+</svg>
